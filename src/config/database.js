@@ -1,7 +1,7 @@
 import { Sequelize } from 'sequelize';
 const sequelize = new Sequelize(
 'cursos_db',
-'root',
+'cristian',
 '',
 {
 host: 'localhost',
